@@ -1,5 +1,27 @@
 # JSON Schema for import
 
+Example:
+```json
+[
+    {
+        "title": "Page One",
+        "description": "This is the description of Page One.",
+        "items": [
+            {"name": "A Slider", "icon": "VolumeUp", "type": "slider"},
+            {"name": "A Checkbox", "icon": "Equalizer", "type": "checkbox"}
+        ]
+    },
+    {
+        "title": "Page Two",
+        "description": "This is the description of Page Two.",
+        "items": [
+            {"name": "A Slider", "icon": "VolumeUp", "type": "slider"},
+            {"name": "A Switch", "icon": "Equalizer", "type": "switch"}
+        ]
+    }
+]
+```
+
 ## Root
 
 Every file you want to import is a list of pages (`[]`)
